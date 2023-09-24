@@ -23,6 +23,10 @@ git config --global alias.lg "log --oneline --graph"
 
 ### Alternatives
 
-1. You could modify the `gl` alias in this project to
-   ```
+You could fork this project and modify the `gl` alias in this project to
 
+```
+alias gl="git log --oneline --graph"
+```
+
+which would also maintain the current behavior.
